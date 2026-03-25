@@ -147,15 +147,9 @@ gesetzt - Richtige Permission (`DeviceManagementServiceConfig.Read.All`)
 -   Sensor-Intervall: **1x täglich**
 -   Primary Channel: Days Until Earliest Expiry
 
-------------------------------------------------------------------------
-
-## 📄 Lizenz
-
-Intern / Custom Use\
-(ggf. anpassen)
 
 ------------------------------------------------------------------------
 
 ## 👤 Autor
 
-Patrick
+RASC79
